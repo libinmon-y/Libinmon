@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "rev": 1796154181706,
+ "site": {
+  "name": "LIBIN's Ocean",
+  "owner": "Libin",
+  "role": "Technical Support Engineer",
+  "city": "Trivandrum",
+  "tagline": "The good stuff is below the surface. Scroll to dive.",
+  "intro": "A dreamer at heart, driven by curiosity, creating memories that last a lifetime.",
+  "photo": "",
+  "tags": [
+   "Bikes",
+   "Mountains",
+   "Ocean"
+  ]
+ },
+ "home": {
+  "hobby": "",
+  "hobbyText": "",
+  "topics": ""
+ },
+ "contact": {
+  "email": "libin.mon@outlook.com",
+  "links": [
+   {
+    "label": "Instagram",
+    "url": "www.instagram.com/1ibinmon"
+   }
+  ]
+ },
+ "about": {
+  "story": "",
+  "story2": "",
+  "work": "",
+  "workSkills": [],
+  "log": [],
+  "whyBikes": "",
+  "whyMountains": "",
+  "whyOcean": ""
+ },
+ "rides": {
+  "line": "",
+  "bike": {
+   "name": "",
+   "about": "",
+   "engine": "",
+   "year": "",
+   "odo": "",
+   "photo": ""
+  },
+  "list": [
+   {
+    "name": "Kalimala",
+    "line": "",
+    "distance": "",
+    "time": "",
+    "season": "",
+    "story": "",
+    "photo": ""
+   },
+   {
+    "name": "Kanyakumari",
+    "line": "",
+    "distance": "",
+    "time": "",
+    "season": "",
+    "story": "",
+    "photo": ""
+   },
+   {
+    "name": "Kothayar",
+    "line": "",
+    "distance": "",
+    "time": "",
+    "season": "",
+    "story": "",
+    "photo": ""
+   }
+  ],
+  "dreams": [
+   {
+    "name": "",
+    "why": ""
+   },
+   {
+    "name": "",
+    "why": ""
+   }
+  ]
+ },
+ "gallery": {
+  "line": "",
+  "photos": []
+ }
+}
