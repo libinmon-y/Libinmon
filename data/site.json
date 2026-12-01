@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796154481478,
+ "rev": 1796154652703,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -52,42 +52,15 @@
   "list": [
    {
     "name": "Kalimala",
-    "line": "",
-    "distance": "",
-    "time": "",
-    "season": "",
-    "story": "",
-    "photo": ""
-   },
-   {
-    "name": "Kanyakumari",
-    "line": "",
-    "distance": "",
-    "time": "",
-    "season": "",
-    "story": "",
-    "photo": ""
-   },
-   {
-    "name": "Kothayar",
-    "line": "",
-    "distance": "",
-    "time": "",
-    "season": "",
-    "story": "",
-    "photo": ""
+    "line": "Awesome",
+    "distance": "54",
+    "time": "1.30 Hrs",
+    "season": "October",
+    "story": "Just a good memory with friends ",
+    "photo": "photos/ride-20261202-012047-o5ik.jpg"
    }
   ],
-  "dreams": [
-   {
-    "name": "",
-    "why": ""
-   },
-   {
-    "name": "",
-    "why": ""
-   }
-  ]
+  "dreams": []
  },
  "gallery": {
   "line": "",
