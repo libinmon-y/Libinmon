@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796157494061,
+ "rev": 1796157837700,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -44,19 +44,19 @@
   "whyOcean": ""
  },
  "rides": {
-  "line": "",
+  "line": "Born to ride, built for the journey.",
   "bike": {
-   "name": "",
-   "about": "",
-   "engine": "",
-   "year": "",
-   "odo": "",
-   "photo": ""
+   "name": "Honda CB350 RS",
+   "about": "Honda CB350RS. Classic soul, modern spirit.\n\nTwo wheels, endless freedom, and a love that never fades. ",
+   "engine": "350",
+   "year": "2026",
+   "odo": "6500",
+   "photo": "photos/bike-20261202-021302-ppqc.jpg"
   },
   "list": [
    {
     "name": "Kalimala",
-    "line": "Awesome",
+    "line": "Kalimala, where the mountains touch the sky and the soul finds peace.",
     "distance": "54",
     "time": "1.30 Hrs",
     "season": "October",
@@ -64,7 +64,12 @@
     "photo": "photos/ride-20261202-012047-o5ik.jpg"
    }
   ],
-  "dreams": []
+  "dreams": [
+   {
+    "name": "Munnar",
+    "why": "Kolukkumalai sunrise point and the beautiful tea plantations "
+   }
+  ]
  },
  "gallery": {
   "line": "A collection of moments, memories, and little pieces of me.",
