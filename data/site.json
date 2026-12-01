@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796159137422,
+ "rev": 1796159313129,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -78,6 +78,15 @@
     "season": "October",
     "story": "Just a good memory with friends ",
     "photo": "photos/ride-20261202-012047-o5ik.jpg"
+   },
+   {
+    "name": "Kanyakumari",
+    "line": "Golden sunrise point",
+    "distance": "72",
+    "time": "2Hrs",
+    "season": "Anytime ",
+    "story": "An unplanned family trip which turned unforgettable.",
+    "photo": "photos/ride-20261202-023823-ou16.jpg"
    }
   ],
   "dreams": [
