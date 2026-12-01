@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796157464986,
+ "rev": 1796157494061,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -26,6 +26,10 @@
    {
     "label": "Instagram",
     "url": "www.instagram.com/1ibinmon"
+   },
+   {
+    "label": "Linkedin",
+    "url": "www.linkedin.com/libinmon"
    }
   ]
  },
