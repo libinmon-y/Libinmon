@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796154181706,
+ "rev": 1796154310928,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -91,6 +91,12 @@
  },
  "gallery": {
   "line": "",
-  "photos": []
+  "photos": [
+   {
+    "img": "photos/gallery-20261202-011454-q847.jpg",
+    "caption": "Logo",
+    "cat": "bikes"
+   }
+  ]
  }
 }
