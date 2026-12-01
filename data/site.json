@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796158277390,
+ "rev": 1796158305582,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -94,6 +94,11 @@
     "img": "photos/gallery-20261202-020630-4etc.jpg",
     "caption": "Kanyakumari",
     "cat": "ocean"
+   },
+   {
+    "img": "photos/gallery-20261202-022137-q85o.jpg",
+    "caption": "Kovalam",
+    "cat": "bikes"
    }
   ]
  }
