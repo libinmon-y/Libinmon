@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796159662054,
+ "rev": 1796159812794,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -24,12 +24,16 @@
   "email": "libin.mon@outlook.com",
   "links": [
    {
-    "label": "Instagram",
+    "label": "INSTAGRAM",
     "url": "www.instagram.com/1ibinmon"
    },
    {
     "label": "X",
     "url": "http://www.x.com/libinmon_"
+   },
+   {
+    "label": "SNAPCHAT",
+    "url": "https://www.snapchat.com/%40libin.mon?share_id=MTcBKjW3utY&locale=en-IN&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcAV8GFlleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp1VlTA7B34AiCv0-TU7C62ueIEO4_bntxhSy5B1MBKXv58mWC6v10XK2pZSK_aem_z9Ytp_UPPHs3RrTjXzJwnQ"
    }
   ]
  },
