@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796159911100,
+ "rev": 1796159983218,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -34,6 +34,10 @@
    {
     "label": "SNAPCHAT",
     "url": "https://www.snapchat.com/add/libin.mon?share_id=KGIdsBrCIio&locale=en-IN"
+   },
+   {
+    "label": "LINKED IN",
+    "url": "https://www.linkedin.com/in/libinmon?utm_source=share_via&utm_content=profile&utm_medium=member_android"
    }
   ]
  },
