@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796157937797,
+ "rev": 1796158231965,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -34,14 +34,30 @@
   ]
  },
  "about": {
-  "story": "",
-  "story2": "",
-  "work": "",
-  "workSkills": [],
-  "log": [],
-  "whyBikes": "",
-  "whyMountains": "",
-  "whyOcean": ""
+  "story": "Updating soon",
+  "story2": "Cooking ",
+  "work": "I'll crash it and fix it in name of troubleshooting.",
+  "workSkills": [
+   "IT TECHNICIAN",
+   "TROUBLESHOOTING."
+  ],
+  "log": [
+   {
+    "year": "2021",
+    "text": "Joined Cognizant "
+   },
+   {
+    "year": "2025",
+    "text": "Left Cognizant for new journey"
+   },
+   {
+    "year": "2025",
+    "text": "Joined UST for new adventure "
+   }
+  ],
+  "whyBikes": "Bike is the reason that keep me moving",
+  "whyMountains": "I can live my rest of my life on mountains",
+  "whyOcean": "Ocean is the place where I born and brought up"
  },
  "rides": {
   "line": "Born to ride, built for the journey.",
