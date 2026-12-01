@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 1796158305582,
+ "rev": 1796158350077,
  "site": {
   "name": "LIBIN's Ocean",
   "owner": "Libin",
@@ -99,6 +99,11 @@
     "img": "photos/gallery-20261202-022137-q85o.jpg",
     "caption": "Kovalam",
     "cat": "bikes"
+   },
+   {
+    "img": "photos/gallery-20261202-022218-uqp9.jpg",
+    "caption": "Kothayar",
+    "cat": "mountains"
    }
   ]
  }
